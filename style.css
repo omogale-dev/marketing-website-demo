@@ -1,0 +1,279 @@
+/* ===== Reset & Base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #f5c400 0%, #ffb800 100%);
+  color: #fff;
+}
+
+.hero-text {
+  flex: 1 1 55%;
+  animation: slideInLeft 1.2s ease-out forwards;
+}
+
+.hero-text h1 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-text .highlight {
+  font-weight: 700;
+  color: #fff;
+  background: rgba(0,0,0,0.2);
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+
+.hero-text .price {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.hero-text p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+.hero-text ul {
+  list-style: none;
+}
+
+.hero-text ul li {
+  margin-bottom: 10px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+/* ===== Lead Form ===== */
+.form-box {
+  flex: 1 1 35%;
+  background: #fff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  animation: slideInRight 1.2s ease-out forwards;
+}
+
+.form-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 1.3rem;
+}
+
+.form-box input, .form-box textarea, .form-box button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.form-box input:focus, .form-box textarea:focus {
+  border-color: #f5c400;
+  outline: none;
+}
+
+.form-box button {
+  background: #f5c400;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.form-box button:hover {
+  background: #ffb800;
+  transform: translateY(-3px);
+}
+
+/* ===== Why Work With Us ===== */
+.why-us {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.why-us h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #f5c400;
+}
+
+.why-us p {
+  font-size: 1rem;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.portfolio {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.portfolio img {
+  width: 200px;
+  height: auto;
+  border-radius: 15px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.portfolio img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ===== Pricing ===== */
+.pricing {
+  padding: 60px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.pricing h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #f5c400;
+}
+
+.pricing-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: #f9f9f9;
+  border-radius: 20px;
+  padding: 20px;
+  width: 90%;
+  max-width: 280px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.best-seller {
+  border: 2px solid #f5c400;
+  background: linear-gradient(135deg, #fff7d6 0%, #fff2b3 100%);
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.card p {
+  margin-bottom: 10px;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #333;
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* ===== Animations ===== */
+@keyframes slideInLeft {
+  0% { opacity: 0; transform: translateX(-50px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+  0% { opacity: 0; transform: translateX(50px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .hero-text, .form-box {
+    flex: 1 1 100%;
+    margin-bottom: 30px;
+  }
+
+  .hero-text h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-text .price {
+    font-size: 1rem;
+  }
+
+  .form-box h2 {
+    font-size: 1.1rem;
+  }
+
+  .pricing h2, .why-us h2 {
+    font-size: 1.8rem;
+  }
+
+  .portfolio img {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .card {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 500px) {
+  .hero-text h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero-text p, .hero-text ul li {
+    font-size: 0.9rem;
+  }
+
+  .form-box input, .form-box textarea, .form-box button {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+
+  .card h3 {
+    font-size: 1rem;
+  }
+
+  .card p {
+    font-size: 0.85rem;
+  }
+}
